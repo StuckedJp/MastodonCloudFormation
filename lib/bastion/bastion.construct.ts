@@ -136,7 +136,7 @@ export class BastionConstruct extends Construct {
       `cd /root`,
       `git clone https://github.com/libvips/libvips.git`,
       `cd libvips`,
-      `git switch v8.18.7 --detach`,
+      `git switch v8.19.0 --detach`,
       `meson setup build`,
       `cd build`,
       `meson compile`,
