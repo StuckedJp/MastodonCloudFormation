@@ -111,6 +111,7 @@ export class BastionConstruct extends Construct {
       `apt-get update`,
       `apt-get install -y nodejs`,
       // Yarn
+      `npm install -g corepack`,
       `corepack enable`,
 
       // AWS CLI

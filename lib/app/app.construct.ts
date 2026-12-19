@@ -125,6 +125,7 @@ export class AppConstruct extends Construct {
       `apt-get update`,
       `apt-get install -y nodejs`,
       // Yarn
+      `npm install -g corepack`,
       `corepack enable`,
 
       // AWS CLI
